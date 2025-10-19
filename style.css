@@ -1,0 +1,607 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eedabe;
+    padding-top: 20px;
+}
+
+.nav {
+    margin-bottom: 20px;
+    text-align: center;
+    justify-content: center;
+    background-color: #343a40;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    top: 0;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    background-color: #2b2621;
+}
+
+.navbtn {
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    color: white;
+    margin: 0 15px;
+    padding: 10px 20px;
+    transition: background-color 0.1s ease;
+}
+
+.navbtn:hover {
+    background-color: #af9780;
+    cursor: pointer;
+    color: #2b2621;
+}
+
+.navbtn:hover a {
+    color: #2b2621;
+}
+
+.navli {
+    text-decoration: none;
+    color: white;
+}
+
+.navli:hover {
+    color: white !important;
+}
+
+.searchdiv {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+#searchbar {
+    padding: 10px;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+}
+
+#searchbar:focus {
+    border-color: #af9780;
+    outline: none;
+}
+
+.maindiv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.newcards {
+    background-color: #ffffff;
+    width: 250px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.newcards:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.newcards img {
+    max-height: 140px;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.newcards h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #281f16;
+}
+
+.newcards p {
+    font-size: 14px;
+    color: #212121;
+}
+
+footer {
+    background-color: #2b2621;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: inherit !important;
+    text-decoration: none !important;
+}
+
+.topbackdiv {
+    background-image: url("https://amazingarchitecture.com/storage/files/1/architecture-firms/zikzak-architects/hotel-interior-design/hotel-interior-design-zikzak-architects-3.jpg");
+}
+
+.topbackdiv h1,
+.topbackdiv h3 {
+    color: white;
+}
+
+.topbackdiv {
+    background-image: url(https://amazingarchitecture.com/storage/files/1/architecture-firms/zikzak-architects/hotel-interior-design/hotel-interior-design-zikzak-architects-3.jpgf);
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slick-list {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    /* height: 500px !important; */
+    flex-direction: column;
+    justify-content: center;
+}
+
+.sliderdiv {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.slidediv {
+    height: 500px !important;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.slidediv h1,
+.slidediv h3 {
+    color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #eedabe;
+}
+
+.services-awards {
+    display: flex;
+    gap: 40px;
+    padding: 50px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.services,
+.awards {
+    width: 45%;
+    background-color: #ffffff9c;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.services h2,
+.awards h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #333;
+    /* Dark gray for titles */
+    text-align: center;
+    border-bottom: 2px solid #333;
+    /* Thin underline */
+    padding-bottom: 10px;
+}
+
+.service-item,
+.award-item {
+    margin-bottom: 20px;
+}
+
+.service-item h3,
+.award-item h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: #444;
+    /* Slightly lighter gray for headings */
+}
+
+.service-item p,
+.award-item p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #666;
+    /* Medium gray for descriptions */
+}
+
+.award-item strong {
+    font-weight: bold;
+    color: #333;
+    /* Dark gray for emphasis */
+}
+
+.service-item:last-child,
+.award-item:last-child {
+    margin-bottom: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+header {
+    text-align: center;
+    padding: 50px;
+    background-color: #333;
+    color: #fff;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+.skills-awards {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+    background-color: #fff;
+}
+
+.skills,
+.awards {
+    width: 40%;
+}
+
+.skills h2,
+.awards h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li,
+.awards p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.expertise {
+    text-align: center;
+    padding: 50px;
+    background-color: #f2f2f2;
+}
+
+.expertise h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.expertise-container {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+}
+
+.expertise-container div {
+    text-align: center;
+}
+
+.expertise-container h3 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.recent-works {
+    text-align: center;
+    padding: 50px;
+    background-color: #fff;
+}
+
+.recent-works h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.recent-works p {
+    font-size: 1.1rem;
+}
+
+h2 {
+    color: #4d3520 !important;
+}
+
+.slick-dots li.slick-active button:before {
+    color: #6d5540 !important;
+}
+
+.services-awards {
+    background-repeat: no-repeat;
+    background-image: url("./background-1.png");
+}
+
+.numbersdiv>h3 {
+    font-size: 120px;
+}
+
+.numbersdiv>p {
+    left: -10px;
+    width: 85px;
+    color: #4f2f14;
+    font-weight: bold;
+    top: -83px;
+    background-color: #f2f2f2;
+    position: relative;
+    font-size: 12px;
+}
+
+.hotel-footer {
+    background-color: #232222;
+    /* Dark background for contrast */
+    color: #fff;
+    /* White text for readability */
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #444;
+    /* Subtle separator */
+}
+
+.footer-contact,
+.footer-form {
+    width: 45%;
+}
+
+.footer-contact h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.footer-contact p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #bbb;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #7b7a7a;
+    background-color: #222;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.contact-form button:hover {
+    background-color: #555;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+.footer-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-menu ul li {
+    margin-bottom: 8px;
+}
+
+.footer-menu ul li a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-menu ul li a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+.footer-contact-info {
+    font-size: 0.9rem;
+    width: 50%;
+}
+
+.footer-contact-info p {
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    color: #bbb;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.footer-menu {
+    display: flex;
+    width: 50%;
+    justify-content: space-evenly;
+}
+
+.footer-menu>ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-menu ul li {
+    margin: 0px 0px 10px 28px !important;
+}
+
+html {
+    scrollbar-color:#3d301f lightgray;
+    /* scrollbar-width: thin; */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #3d301f;
+    margin: 0;
+    padding: 0;
+}
+
+.testimonials-section {
+    /* background-color: #f9f9f9; */
+    padding: 50px 20px;
+    margin-top: 60px;
+    background-image: url(./background-2.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #5a3b27;
+}
+
+.testimonial-quote {
+    font-size: 1.2rem;
+    font-style: italic;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.testimonial-author {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #646464;
+}
+
+.testimonial-dots {
+    margin-top: 10px;
+}
+
+.testimonial-dots .dot {
+    height: 10px;
+    width: 10px;
+    background-color: #a7a5a4;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.testimonial-dots .dot.active {
+    background-color: #222;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.info-column {
+    flex: 1;
+    margin: 0 10px;
+}
+
+.info-column h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.info-column p {
+    margin: 10px 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .info-grid {
+        flex-direction: column;
+    }
+
+    .info-column {
+        margin-bottom: 20px;
+    }
+}

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+
+    </style>
+</head>
+
+<body>
+
+    <nav class="nav">
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-home"></i> Home</a></button>
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-book"></i> Bookings</a></button>
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-door-open"></i> Room Details</a></button>
+        <button class="navbtn" onclick="scrollToServices()"><i class="fas fa-concierge-bell"></i> Services</button>
+        <button class="navbtn" onclick="scrollToBottom()"><i class="fas fa-phone-alt"></i>
+            Contact</button>
+    </nav>
+    <div class="sliderdiv">
+
+        <div class="col-12">
+            <!-- Image Slider Section -->
+            <div class="slider">
+                <!-- Dynamic images will be added here -->
+            </div>
+        </div>
+    </div>
+    <section class="services-awards">
+        <div class="services">
+            <h2>Our Premium Services</h2>
+            <div class="service-item">
+                <h3>Room Service</h3>
+                <p>24/7 personalized in-room dining with a wide range of gourmet options.</p>
+            </div>
+            <div class="service-item">
+                <h3>Luxury Suites</h3>
+                <p>Experience comfort in our elegantly designed luxury suites.</p>
+            </div>
+            <div class="service-item">
+                <h3>Spa & Wellness</h3>
+                <p>Relax and rejuvenate with world-class spa therapies and wellness programs.</p>
+            </div>
+            <div class="service-item">
+                <h3>Fine Dining</h3>
+                <p>Delight your taste buds with exquisite dishes from our master chefs.</p>
+            </div>
+            <div class="service-item">
+                <h3>Event Hosting</h3>
+                <p>Perfect venues for weddings, conferences, and celebrations.</p>
+            </div>
+        </div>
+        <div class="awards">
+            <h2>Awards & Recognitions</h2>
+            <div class="award-item">
+                <h3>2022</h3>
+                <p><strong>Best Luxury Hotel of the Year</strong></p>
+                <p>Recognized for exceptional hospitality and service standards.</p>
+            </div>
+            <div class="award-item">
+                <h3>2023</h3>
+                <p><strong>Excellence in Hospitality</strong></p>
+                <p>Awarded for creating memorable guest experiences.</p>
+            </div>
+            <div class="award-item">
+                <h3>2024</h3>
+                <p><strong>Best Hotel Experience</strong></p>
+                <p>Awarded for creating the best hotel experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="expertise">
+        <h2>Our Expertise</h2>
+        <div class="expertise-container">
+            <div class="numbersdiv">
+                <h3>01.</h3>
+                <p>Hospitality</p>
+            </div>
+            <div class="numbersdiv">
+                <h3>02.</h3>
+                <p>Culinary Arts</p>
+            </div>
+            <div class="numbersdiv">
+                <h3>03.</h3>
+                <p>Event Planning</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="recent-works">
+        <h2>Our Recent Events</h2>
+        <p>Creating unforgettable experiences for our guests.</p>
+        <p>From weddings to corporate events, we handle it all.</p>
+    </section>
+
+
+    <!-- <div class="topbackdiv">
+        <h1 class="">Welcome to Hotel Ease!</h1>
+        <h3 class="">We are here to serve you! Look at our amazing collection of rooms.</h3>
+    </div> -->
+
+
+    <div class="searchdiv">
+        <input type="text" id="searchbar" placeholder="Search...">
+    </div>
+
+    <div class="maindiv" id="maindiv">
+        <!-- Cards will be appended here -->
+    </div>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <h2>What Our Guests Say</h2>
+            <!-- Testimonials Section -->
+            <div class="slider2">
+
+            </div>
+
+            <!-- Hotel History and Achievements -->
+            <div class="info-grid">
+                <div class="info-column">
+                    <h3>Our History</h3>
+                    <p><strong>1995 - Founded:</strong> Established as a family-owned boutique hotel.</p>
+                    <p><strong>2005 - Expansion:</strong> Renovated to include 50 luxury suites and dining areas.</p>
+                </div>
+                <div class="info-column">
+                    <h3>Milestones</h3>
+                    <p><strong>2010 - Awarded:</strong> 'Best Boutique Hotel' by National Hospitality Awards.</p>
+                    <p><strong>2020 - Sustainability:</strong> Recognized for eco-friendly practices and operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="hotel-footer">
+        <div class="footer-content">
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h2>WE'D LOVE TO HOST YOU. LET'S CONNECT.</h2>
+                <p>Feel free to reach out for bookings, inquiries, or feedback. We're here to make your stay
+                    exceptional.</p>
+            </div>
+
+            <!-- Form Section -->
+            <div class="footer-form">
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name*" required>
+                    <input type="email" placeholder="Email Address*" required>
+                    <input type="tel" placeholder="Phone Number*" required>
+                    <textarea placeholder="Your Message*" required></textarea>
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <!-- Quick Links Section -->
+            <div class="footer-menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Rooms & Suites</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Address & Social Media Section -->
+            <div class="footer-contact-info">
+                <p><strong>Email:</strong> reservations@yourhotel.com</p>
+                <p><strong>Address:</strong> 123 Luxury Lane, Paradise City, Country</p>
+                <p><strong>Phone:</strong> +123-456-7890</p>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">LN</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Section -->
+        <div class="footer-bottom">
+            <p>© 2025 Your Hotel Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="./data/data.js"></script>
+    <script>
+
+        const roomData = {
+            previewimgs: [
+                { imgSrc: "https://amazingarchitecture.com/storage/files/1/architecture-firms/zikzak-architects/hotel-interior-design/hotel-interior-design-zikzak-architects-3.jpg", h1: "Welcome to Hotel Ease!", h3: "We are here to serve you! Look at our amazing collection of rooms." },
+                { imgSrc: "https://cf.bstatic.com/xdata/images/hotel/max1024x768/217323351.jpg?k=415bb99a4983bb5a3a5bb6d79d5271ab3440101966bd3661cae62f458cbde51f&o=&hp=1", h1: "Welcome to Hotel Ease!", h3: "We are here to serve you! Look at our amazing collection of rooms." },
+                { imgSrc: "https://www.mymodernhome.com/media/images/MMH-No23-3840x2160_.e6f02ed0.fill-1920x1080.format-webp.webp", h1: "Welcome to Hotel Ease!", h3: "We are here to serve you! Look at our amazing collection of rooms." },
+
+            ]
+        }
+        const reviews = [
+            {  p1: "An unforgettable stay with exceptional service! The staff made us feel right at home.", p2: "- John Doe, Traveler" },
+            {  p1: "An unforgettable stay with exceptional service! The staff made us feel right at home.", p2: "- John Doe, Traveler" },
+            {  p1: "An unforgettable stay with exceptional service! The staff made us feel right at home.", p2: "- John Doe, Traveler" },
+        ]
+        const sliderDiv = document.querySelector('.slider');
+        roomData.previewimgs.forEach(item => {
+            const div = document.createElement('div');
+            const h1 = document.createElement('h1');
+            const h3 = document.createElement('h3');
+            h1.innerHTML = item.h1;
+            h3.innerHTML = item.h3;
+            div.style.backgroundImage = `url(${item.imgSrc})`;
+            div.setAttribute('class', 'slidediv');
+            // div.setAttribute('alt', 'Room Image');
+            sliderDiv.appendChild(div);
+            div.appendChild(h1);
+            div.appendChild(h3);
+        });
+
+
+        const sliderDiv2 = document.querySelector('.slider2');
+        reviews.forEach(item => {
+            const div = document.createElement('div');
+            div.innerHTML = `
+                <p class="testimonial-quote">
+                    ${item.p1}
+                </p>
+                <p class="testimonial-author">${item.p2}</p>
+               `;
+            // const h1 = document.createElement('h1');
+            // const h3 = document.createElement('h3');
+            // h1.innerHTML = item.h1;
+            // h3.innerHTML = item.h3;
+            // div.style.backgroundImage = `url(${item.imgSrc})`;
+            // div.setAttribute('class', 'slidediv');
+            // // div.setAttribute('alt', 'Room Image');
+            sliderDiv2.appendChild(div);
+            // div.appendChild(h1);
+            // div.appendChild(h3);
+        });
+
+        const cardData = data.map((item, index) => {
+            const newcard = document.createElement('div');
+            newcard.setAttribute("class", "newcards");
+            newcard.setAttribute("id", `${index}`);
+            newcard.setAttribute("onclick", "redirect(event)");
+
+            const newimg = document.createElement('img');
+            newimg.setAttribute("src", item.src);
+
+            const newtitle = document.createElement('h2');
+            newtitle.innerHTML = item.title;
+
+            const newroom = document.createElement('p');
+            newroom.innerHTML = `Room Number: ${item.roomno}`;
+
+            const newbooking = document.createElement('p');
+            newbooking.innerHTML = `Booking Status: ${item.booking}`;
+
+            newcard.appendChild(newimg);
+            newcard.appendChild(newtitle);
+            newcard.appendChild(newroom);
+            newcard.appendChild(newbooking);
+
+            return { card: newcard, item };
+        });
+
+        const maindiv = document.getElementById("maindiv");
+
+        cardData.forEach(cardObj => maindiv.appendChild(cardObj.card));
+
+        function redirect(e) {
+            const cardId = e.target.closest('.newcards').id;
+            window.location = `roomdetails/roomdetails.html?roomnum=${cardId}`;
+        }
+
+        const searchbar = document.getElementById("searchbar");
+        searchbar.addEventListener("input", function () {
+            const query = searchbar.value.toLowerCase();
+
+            const filteredCards = cardData.filter(cardObj => {
+                const { title, roomno, booking } = cardObj.item;
+                return title.toLowerCase().includes(query) ||
+                    roomno.toString().includes(query) ||
+                    booking.toLowerCase().includes(query);
+            });
+
+            maindiv.innerHTML = "";
+
+            filteredCards.forEach(cardObj => maindiv.appendChild(cardObj.card));
+        });
+
+        $(document).ready(function () {
+            $('.slider').slick({
+                dots: true,
+                infinite: true,
+                speed: 500,
+                slidesToShow: 1,
+                adaptiveHeight: true,
+                autoplay: true,
+                autoplaySpeed: 1500,
+                arrows: false
+            });
+        });
+        $(document).ready(function () {
+            $('.slider2').slick({
+                dots: true,
+                infinite: true,
+                speed: 500,
+                slidesToShow: 1,
+                adaptiveHeight: true,
+                autoplay: true,
+                autoplaySpeed: 1500,
+                arrows: false
+            });
+        });
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function scrollToBottom() {
+            window.scrollTo({
+                top: document.body.scrollHeight,
+                behavior: 'smooth'
+            });
+        }
+        function scrollToServices() {
+            window.scrollTo({
+                top: 480,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+
+</html>

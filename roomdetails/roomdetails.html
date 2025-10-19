@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" />
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" />
+    <link rel="stylesheet" type="text/css" href="roomdetails.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin-top: 20px;
+        }
+
+        .nav {
+            text-align: center;
+            background-color: #343a40;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .navbtn {
+            background-color: transparent;
+            border: none;
+            font-size: 16px;
+            color: white;
+            margin: 0 15px;
+            padding: 10px 20px;
+            transition: background-color 0.3s ease;
+        }
+
+        .navbtn:hover {
+            background-color: #007bff;
+            cursor: pointer;
+        }
+
+        .navli {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .slider img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .room-info {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .room-info h3 {
+            color: #714e09;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .room-info p {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .room-description {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .room-description p {
+            margin-bottom: 12px;
+        }
+
+        .stars {
+            color: #f39c12;
+        }
+
+        .buy-room-btn {
+            background-color: #472a07;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        .buy-room-btn:hover {
+            background-color: #623d0f;
+        }
+
+        .room-features {
+            margin-top: 40px;
+            background-color: #f1f1f1;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .features-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .features-list li {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .reviews-section {
+            margin-top: 40px;
+            background-color: #f1f1f1;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .review {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .review .review-author {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .review .review-rating {
+            color: #f39c12;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #0056b3;
+        }
+
+        .feature-icon {
+            color: #3b2206;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="nav">
+        <button class="navbtn"><a href="./../native.html" class="navli"><i class="fas fa-home"></i> Home</a></button>
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-book"></i> Bookings</a></button>
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-door-open"></i> Room Details</a></button>
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-concierge-bell"></i> Services</a></button>
+        <button class="navbtn"><a href="#" class="navli"><i class="fas fa-phone-alt"></i> Contact</a></button>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6">
+                <!-- Image Slider Section -->
+                <div class="slider">
+                    <!-- Dynamic images will be added here -->
+                </div>
+            </div>
+            <div class="col-12 col-md-6">
+                <!-- Room Information Section -->
+                <div class="room-info">
+                    <h3 id="room-title"><i class="fas fa-bed"></i> Room Title</h3>
+                    <p><strong>Room Number:</strong> <span id="room-number">123</span></p>
+                    <p><strong>Booking Status:</strong> <span id="booking-status">Available</span></p>
+                    <div class="room-description">
+                        <h4><i class="fas fa-info-circle"></i> Description</h4>
+                        <p id="room-description">This is a spacious and well-furnished room with a beautiful view. The
+                            room comes with a queen-sized bed, a desk for work, and large windows that let in plenty of
+                            natural light. The bathroom is equipped with modern fixtures and high-end toiletries.
+                            Perfect for a relaxing getaway or a business trip.</p>
+                    </div>
+                    <p><strong>Rating:</strong> <span id="room-rating">4.5</span> <span class="stars">★★★★★</span></p>
+                    <button class="buy-room-btn"><i class="fas fa-cart-plus"></i> Buy Room</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room Features Section -->
+        <div class="room-features">
+            <h3><i class="fas fa-cogs"></i> Room Features</h3>
+            <ul class="features-list" id="room-features">
+                <!-- Features will be dynamically added here -->
+            </ul>
+        </div>
+
+        <!-- Reviews Section -->
+        <div class="reviews-section" id="reviews-section">
+            <h3><i class="fas fa-comments"></i> Reviews</h3>
+            <!-- Reviews will be dynamically added here -->
+        </div>
+    </div>
+
+    <footer class="hotel-footer">
+        <div class="footer-content">
+            <!-- Contact Section -->
+            <div class="footer-contact">
+                <h2>WE'D LOVE TO HOST YOU. LET'S CONNECT.</h2>
+                <p>Feel free to reach out for bookings, inquiries, or feedback. We're here to make your stay
+                    exceptional.</p>
+            </div>
+
+            <!-- Form Section -->
+            <div class="footer-form">
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name*" required>
+                    <input type="email" placeholder="Email Address*" required>
+                    <input type="tel" placeholder="Phone Number*" required>
+                    <textarea placeholder="Your Message*" required></textarea>
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <!-- Quick Links Section -->
+            <div class="footer-menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Rooms & Suites</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#">Spa & Wellness</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Address & Social Media Section -->
+            <div class="footer-contact-info">
+                <p><strong>Email:</strong> reservations@yourhotel.com</p>
+                <p><strong>Address:</strong> 123 Luxury Lane, Paradise City, Country</p>
+                <p><strong>Phone:</strong> +123-456-7890</p>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">LN</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Section -->
+        <div class="footer-bottom">
+            <p>© 2025 Your Hotel Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./../data/data.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script>
+        // Initialize bookedRooms if it doesn't exist
+        let bookedRooms = JSON.parse(localStorage.getItem('bookedRooms')) || [];
+
+        let url = new URL(window.location.href);
+        let roomnum = url.searchParams.get("roomnum");
+        const roomData = data[roomnum];
+
+        if (roomData) {
+            // Set room details dynamically
+            document.getElementById("room-title").innerText = roomData.title;
+            document.getElementById("room-number").innerText = roomData.roomno;
+            document.getElementById("booking-status").innerText = roomData.booking;
+            document.getElementById("room-rating").innerText = roomData.stars.rating;
+            document.getElementById("room-description").innerText = roomData.description;
+
+            // Dynamic image slider
+            const sliderDiv = document.querySelector('.slider');
+            roomData.previewimgs.forEach(imgSrc => {
+                const imgElement = document.createElement('img');
+                imgElement.setAttribute('src', imgSrc);
+                imgElement.setAttribute('alt', 'Room Image');
+                sliderDiv.appendChild(imgElement);
+            });
+
+            // Room features section
+            const roomFeatures = document.getElementById("room-features");
+            roomData.features.forEach(feature => {
+                const featureItem = document.createElement("li");
+                const featureIcon = document.createElement("i");
+                featureIcon.classList.add("fas", "fa-check-circle", "feature-icon");
+                featureItem.appendChild(featureIcon);
+                featureItem.appendChild(document.createTextNode(" " + feature));
+                roomFeatures.appendChild(featureItem);
+            });
+
+            // Dynamic reviews section
+            const reviewsSection = document.getElementById("reviews-section");
+            roomData.reviews.forEach(review => {
+                const reviewDiv = document.createElement("div");
+                reviewDiv.classList.add("review");
+
+                const author = document.createElement("p");
+                author.classList.add("review-author");
+                author.innerText = review.author;
+
+                const rating = document.createElement("p");
+                rating.classList.add("review-rating");
+                rating.innerText = `Rating: ${"★".repeat(review.rating)}${"☆".repeat(5 - review.rating)}`;
+
+                const text = document.createElement("p");
+                text.innerText = review.text;
+
+                reviewDiv.appendChild(author);
+                reviewDiv.appendChild(rating);
+                reviewDiv.appendChild(text);
+
+                reviewsSection.appendChild(reviewDiv);
+            });
+
+            // Update the button text based on booking status
+            const buyRoomButton = document.querySelector(".buy-room-btn");
+            if (roomData.booking === "Booked") {
+                buyRoomButton.innerText = "Already Booked";
+                buyRoomButton.disabled = true; // Disable the button if room is already booked
+            }
+
+            // Handle "Buy Room" click
+            buyRoomButton.addEventListener("click", function () {
+                if (roomData.booking === "Available") {
+                    // Show pop-up to collect user info
+                    const userInfoForm = `
+                    <div id="userInfoModal" class="modal" tabindex="-1" style="display:block;">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title">Enter your details</h5>
+                                    <button type="button" class="close" data-dismiss="modal" aria-label="Close" onclick="remove()">
+                                        <span aria-hidden="true" >&times;</span>
+                                    </button>
+                                </div>
+                                <div class="modal-body">
+                                    <form id="bookingForm">
+                                        <div class="mb-3">
+                                            <label for="name" class="form-label">Name</label>
+                                            <input type="text" class="form-control" id="name" required />
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="email" required />
+                                        </div>
+                                        <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                    document.body.insertAdjacentHTML('beforeend', userInfoForm);
+
+                    const bookingForm = document.getElementById("bookingForm");
+
+                    bookingForm.addEventListener("submit", function (event) {
+                        event.preventDefault();
+
+                        const userName = document.getElementById("name").value;
+                        const userEmail = document.getElementById("email").value;
+
+                        // Update booking status and save to bookedRooms
+                        roomData.booking = "Booked";
+                        bookedRooms.push({
+                            roomNumber: roomData.roomno,
+                            userName: userName,
+                            userEmail: userEmail
+                        });
+
+                        // Store the updated data in localStorage
+                        localStorage.setItem('bookedRooms', JSON.stringify(bookedRooms));
+
+                        // Close the modal
+                        document.getElementById("userInfoModal").style.display = "none";
+
+                        // Update the booking status on the page
+                        document.getElementById("booking-status").innerText = "Booked";
+                        buyRoomButton.innerText = "Already Booked";
+                        buyRoomButton.disabled = true;
+                    });
+                }
+            });
+            function remove() {
+                const element = document.getElementById("userInfoModal");
+                element.remove();
+            }
+            // Initialize Slick Slider
+            $(document).ready(function () {
+                $('.slider').slick({
+                    dots: true,
+                    infinite: true,
+                    speed: 500,
+                    slidesToShow: 1,
+                    adaptiveHeight: true,
+                    autoplay: true,
+                    autoplaySpeed: 1500,
+                    arrows: false
+                });
+            });
+        }
+    </script>
+
+</body>
+
+</html>

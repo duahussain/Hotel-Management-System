@@ -1,0 +1,502 @@
+.maindiv {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin-top: 40px;
+    gap: 15px;
+}
+
+button.navbtn {
+    padding: 10px;
+    background: none;
+    border: none;
+    /* border-bottom-width: 0px; */
+    /* border-bottom: 3px solid #e7e7e2; */
+    transition-duration: 0.1s;
+}
+
+.newcards img {
+    /* width: -webkit-fill-available; */
+    /* height: 200px; */
+    max-height: 400px;
+}
+
+.navbtn:hover {
+    border-bottom-width: 5px;
+
+    /* border-bottom: 3px solid #e54646 !important; */
+}
+
+button.navbtn a {
+    color: white;
+    text-decoration: none;
+}
+
+button.navbtn a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+.newcards {
+    display: flex;
+    width: 100%;
+    /* width: 250px; */
+    /* padding: 35px; */
+
+    gap: 15px;
+    flex-direction: column;
+}
+
+.newimgdiv {
+    overflow: scroll auto;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+/* .nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #343a40;
+    box-shadow: 0px 7px 10px 3px #343a40;
+} */
+
+.searchdiv {
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+#searchbar {
+    padding: 14px 10px;
+    width: 50%;
+    border: 1px solid #2b2621;
+    border-radius: 30px;
+    outline: none;
+}
+
+h2 {
+    color: #514847;
+    font-family: monospace;
+}
+
+p {
+    /* color: #343a40; */
+    font-family: monospace;
+}
+
+.contentdiv {
+    display: flex;
+    flex-direction: column;
+}
+
+.starsdiv {
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    align-items: center;
+}
+
+.rightbtn {
+    background-color: #343a40;
+    border-radius: 16px;
+    height: 30px;
+    display: flex;
+    text-align: center;
+    width: 30px;
+    color: white;
+    border: 1px solid #b6ffb0;
+    font-family: monospace;
+    font-size: 25px;
+    align-items: flex-end;
+    justify-content: flex-end;
+    cursor: pointer;
+
+}
+
+.slick-list {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    height: 410px !important;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.leftbtn {
+    background-color: #343a40;
+    border-radius: 16px;
+    height: 30px;
+    display: flex;
+    cursor: pointer;
+    text-align: center;
+    width: 30px;
+    color: white;
+    border: 1px solid #b6ffb0;
+    font-family: monospace;
+    font-size: 25px;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+html {
+    scrollbar-color: #3d301f lightgray;
+    /* scrollbar-width: thin; */
+}
+
+/* Chrome, Edge, Safari */
+html::-webkit-scrollbar {
+    width: 10px;
+}
+
+html::-webkit-scrollbar-track {
+    background: #3d301f;
+}
+
+html::-webkit-scrollbar-thumb {
+    background: #3d301f;
+    border-radius: 5px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+    background: #3d301f;
+}
+
+.slick-dots li.slick-active button:before {
+    color: #343a40;
+}
+
+.infodiv {
+    padding: 10px 60px;
+}
+
+.starsdiv p {
+    margin: 0 !important;
+}
+
+.slick-prev:before {
+    content: '←';
+    color: #343a40;
+}
+
+.slick-next:before {
+    content: '→';
+    color: #343a40;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin-top: 20px;
+}
+
+.nav {
+    margin-bottom: 20px;
+    text-align: center;
+    justify-content: center;
+    background-color: #2b2621 !important;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    top: 0;
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    background-color: #2b2621;
+}
+
+.navbtn {
+    background-color: transparent;
+    border: none;
+    font-size: 16px;
+    color: white;
+    margin: 0 15px;
+    padding: 10px 20px;
+    transition: background-color 0.2s ease;
+}
+
+.navbtn:hover {
+    background-color: #eedabe !important;
+    cursor: pointer;
+    color: #eedabe;
+}
+
+.navbtn:hover a {
+    color: #2b2621 !important;
+}
+
+.navli {
+    text-decoration: none;
+    color: white;
+}
+
+.navli:hover {
+    color: #2b2621 !important;
+}
+
+
+.slider img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.room-info {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.room-info h3 {
+    color: #5d3508;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.room-info p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.room-description {
+    font-size: 18px;
+       color: #595858;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.room-description p {
+    margin-bottom: 12px;
+}
+
+.stars {
+    color: #f39c12;
+}
+
+.buy-room-btn {
+    background-color: #4b3a29;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.buy-room-btn:hover {
+    background-color: #59482f;
+}
+
+.room-features {
+    margin-top: 40px;
+    background-color: #f1f1f1;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.features-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.features-list li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.reviews-section {
+    margin-top: 40px;
+    background-color: #f1f1f1;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.review {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.review .review-author {
+    font-weight: bold;
+    color: #333;
+}
+
+.review .review-rating {
+    color: #f39c12;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #37200b;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #432818;
+}
+
+.feature-icon {
+    color: #703e0e;
+    margin-right: 10px;
+}
+
+.hotel-footer {
+    background-color: #111;
+    /* Dark background for contrast */
+    color: #fff;
+    /* White text for readability */
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #444;
+    /* Subtle separator */
+}
+
+.footer-contact,
+.footer-form {
+    width: 45%;
+}
+
+.footer-contact h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-contact p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #bbb;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #444;
+    background-color: #222;
+    color: #fff;
+    border-radius: 5px;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #444;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.contact-form button:hover {
+    background-color: #555;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+}
+
+.footer-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-menu ul li {
+    margin-bottom: 8px;
+}
+
+.footer-menu ul li a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-menu ul li a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+.footer-contact-info {
+    font-size: 0.9rem;
+}
+
+.footer-contact-info p {
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+    color: #bbb;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.footer-menu {
+    display: flex;
+    width: 50%;
+    justify-content: space-evenly;
+}
+
+.footer-menu>ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-menu ul li {
+    margin: 0px 0px 10px 28px !important;
+}
+
+.container {
+    margin-top: 55px;
+}
+.slick-dots li.slick-active button:before {
+    color: #3b2608 !important;
+}
